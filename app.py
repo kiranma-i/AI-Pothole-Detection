@@ -105,7 +105,7 @@ if "results_data" not in st.session_state:
 st.markdown("""
     <div class="main-header">
         <div>
-            <h1>🛣️ PaveVision AI - Pothole Detection System</h1>
+            <h1>🛣️ AI - Powered Pothole Detection System</h1>
             <p>Automated Road Surface Defect Inspection, Severity Grading & Engineering Report Generator</p>
         </div>
         <div class="status-pill">● AI ENGINE READY</div>
