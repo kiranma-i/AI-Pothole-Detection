@@ -10,7 +10,7 @@ from report_generator import ReportGenerator
 # Page Configuration & Interactive Dashboard Styling
 # -------------------------------------------------------------------
 st.set_page_config(
-    page_title="PaveVision AI - Pothole Detection System",
+    page_title="AI - Pothole Detection System",
     page_icon="🛣️",
     layout="wide",
     initial_sidebar_state="expanded"
